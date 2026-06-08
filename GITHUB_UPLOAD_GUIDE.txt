@@ -1,0 +1,50 @@
+============================================================
+GITHUB UPLOAD GUIDE — Team DAY-M (Kaluputi Mohan)
+INDIA.RUNS Hackathon Submission
+============================================================
+
+STEP 1 — Create a new GitHub repository
+-----------------------------------------
+1. Go to https://github.com/new
+2. Repository name:  india-runs-day-m
+3. Set to PUBLIC (required by the hackathon!)
+4. Click "Create repository"
+5. Your repo URL will be:  https://github.com/YOUR_USERNAME/india-runs-day-m
+
+
+STEP 2 — Upload files (Easy method: drag & drop)
+--------------------------------------------------
+1. Open your new repo on GitHub
+2. Click "uploading an existing file" (shown on the empty repo page)
+3. Drag ALL files from the code zip into the uploader:
+   - README.md
+   - main.py
+   - requirements.txt
+   - src/ranking_engine.py
+   - src/data_generator.py
+   - src/__init__.py
+   - output/ranked_candidates.csv
+4. In "Commit changes" box type:  Initial submission - Team DAY-M
+5. Click "Commit changes"
+
+✓ DONE! Your public repo URL is ready to paste into the hackathon form.
+
+
+STEP 3 — What to submit on hack2skill
+---------------------------------------
+1. GitHub repo:   https://github.com/YOUR_USERNAME/india-runs-day-m
+2. PDF deck:      Upload INDIA_RUNS_Presentation.pdf
+3. Ranked output: Upload ranked_candidates.csv  (already in the output/ folder)
+
+
+ALTERNATIVE — Command line method (if you know Git)
+-----------------------------------------------------
+git clone https://github.com/YOUR_USERNAME/india-runs-day-m
+# copy all files into the cloned folder
+git add .
+git commit -m "Initial submission - Team DAY-M"
+git push origin main
+
+============================================================
+NOTE: Replace YOUR_USERNAME with your actual GitHub username!
+============================================================

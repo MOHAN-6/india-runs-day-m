@@ -1,0 +1,9 @@
+# INDIA.RUNS - AI Candidate Ranking System
+# Core pipeline uses Python standard library only.
+# These are optional dependencies for extended analysis/notebooks.
+
+pandas>=1.5.0          # DataFrame analysis of output CSV
+numpy>=1.21.0          # Numerical operations
+scikit-learn>=1.0.0    # Optional: TF-IDF vectorizer for advanced skill matching
+matplotlib>=3.5.0      # Optional: score distribution visualization
+jupyter>=1.0.0         # Optional: notebook exploration
